@@ -4,3 +4,4 @@
 |:--------|:--------------------------------------------------------------|
 |佐藤(講師)|[提出先](https://github.com/nao-sato/First-Semester-Task-Osaka)|
 |大上|[提出課題](https://github.com/karma036key/First_Semester_task)|
+|辻本|[課題](https://github.com/tatsuya-tsujimoto/First-Semester-Task)|
