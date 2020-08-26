@@ -4,10 +4,10 @@
 |:--------|:--------------------------------------------------------------|
 |佐藤(講師)|[提出先](https://github.com/nao-sato/First-Semester-Task-Osaka)|
 |大上|[提出課題](https://github.com/karma036key/First_Semester_task)|
-|小野||
 |北川||
 |齋藤||
 |詫間|[提出課題](https://github.com/takuma-shousuke/First-Semester-Task)|
 |辻本|[提出先](https://github.com/tatsuya-tsujimoto/First-Semester-Task)|
 |戸田|[提出先](https://github.com/yodai-toda/First-Semester-Task)|
 |中野|[提出先](https://github.com/yuki-nakano/First-Semester-Task)|
+|三好|[提出先](https://github.com/Takuto-Miyoshi/First_Semester_task)|
