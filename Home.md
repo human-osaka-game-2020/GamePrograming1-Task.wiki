@@ -7,6 +7,7 @@
 |小野|[提出先](https://github.com/ono-hikaru81/First-Semester-Task.git)|
 |北川||
 |齋藤|[提出先](https://github.com/hiroaki-saitou-0410/first-Semester-Task.git)|
+|ｻﾝｶﾒｶ ｿﾗｳｯｨｯﾄ|[提出先](https://github.com/soravit-sungkameka/First-Semester-Task)|
 |詫間|[提出課題](https://github.com/takuma-shousuke/First-Semester-Task)|
 |辻本|[提出先](https://github.com/tatsuya-tsujimoto/First-Semester-Task)|
 |戸田|[提出先](https://github.com/yodai-toda/First-Semester-Task)|
