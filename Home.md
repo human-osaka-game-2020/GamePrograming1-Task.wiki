@@ -5,7 +5,7 @@
 |佐藤(講師)|[提出先](https://github.com/nao-sato/First-Semester-Task-Osaka)|
 |大上|[提出課題](https://github.com/karma036key/First_Semester_task)|
 |小野|[提出先](https://github.com/ono-hikaru81/First-Semester-Task.git)|
-|北川||
+|北川|[https://github.com/kitagawa-souma/First-Semester-Task]|
 |齋藤|[提出先](https://github.com/hiroaki-saitou-0410/first-Semester-Task.git)|
 |ｻﾝｶﾒｶ ｿﾗｳｯｨｯﾄ|[提出先](https://github.com/soravit-sungkameka/First-Semester-Task)|
 |詫間|[提出課題](https://github.com/takuma-shousuke/First-Semester-Task)|
