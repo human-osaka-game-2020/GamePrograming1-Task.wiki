@@ -13,3 +13,4 @@
 |戸田|[提出先](https://github.com/yodai-toda/First-Semester-Task)|
 |中野|[提出先](https://github.com/yuki-nakano/First-Semester-Task)|
 |三好|[提出先](https://github.com/Takuto-Miyoshi/First_Semester_task)|
+|相坂|[追試提出先](https://github.com/Yuma-Aisaka/PG1_Aisaka_Tuishi.wiki.git)|
